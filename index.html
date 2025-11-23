@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        <link rel="stylesheet" href="style.css">
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+            crossorigin="anonymous">
+        <link rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+            integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+            crossorigin="anonymous" referrerpolicy="no-referrer" />
+ <style>
+    #tools-containers{
+        background: lightgray;
+        width: 100%;
+        padding: 40px 0;
+    }
+        body {
+            background-color: #f5f5f5;
+            padding: 0;
+        }
+        
+        .card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: none;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            height: 100%;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+        }
+        
+        .card-logo {
+            width: 80px;
+            height: 80px;
+            margin: 20px auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 48px;
+        }
+        
+        .card-title {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: #333;
+        }
+        
+        .card-text {
+            color: #666;
+            font-size: 0.95rem;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+            color: #333;
+            font-weight: 700;
+        }
+    
+    
+        *{
+            transition: all 0.4s ease;
+        }
+   html{
+    scroll-behavior: smooth;
+   }
+    .nav-links>ul,li,a{
+        display: flex;
+        padding-right: 30px;
+        text-decoration: none;
+        text-transform: capitalize;
+        font-weight: 900;
+        color: black;
+        }
+
+.portfolio-image-content{
+    display: flex;
+    justify-content: center;
+    gap:100px;
+    background-color: rgb(240,248,255);
+    
+}
+#content-image-pic{
+    background-color: lightgrey;
+    padding-top: 50px;
+    justify-content: space-evenly;
+    padding-bottom: 100px;
+    flex-wrap: wrap;
+}
+.image-umer>img:hover{
+    box-shadow: 0,0,0,0.25px;
+    transform: scale(0.9);
+}
+ 
+.image-umer>img{
+     box-shadow: 2px 2px 2px 20px darkgrey;
+     transition: transform 1s ease; 
+}
+.card-one{
+
+   
+     width: 270px;
+     height: 270px;
+     justify-content: center;
+     text-align: center;
+     margin-left: 20px; 
+     border-radius: 10px;
+     margin-top: 30px;
+     margin-bottom: 40px;
+       
+}
+.card-one:hover{
+      transform: scale(0.9);
+       box-shadow: 2px 2px 2px 20px darkgrey;
+}
+#web-icon{
+    font-size: xx-large;
+    padding-top: 40px;
+   
+}
+.card-top-section{
+    
+ display: flex;
+ flex-wrap: wrap;
+    justify-content: center;
+    background: lightgray;
+}
+
+/* Contact Form Styles */
+.form-control:focus {
+    border-color: #667eea !important;
+    box-shadow: 0 0 0 0.25rem rgba(102, 126, 234, 0.25) !important;
+}
+
+button[type="submit"]:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(102, 126, 234, 0.4);
+    transition: all 0.3s ease;
+}
+
+/* Footer Styles */
+.footer {
+    background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+    color: white;
+    padding: 50px 0 20px 0;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+.footer-section {
+    margin: 20px;
+    min-width: 250px;
+}
+
+.footer-section h3 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    color: #fff;
+}
+
+.footer-section p, .footer-section a {
+    color: #bdc3c7;
+    text-decoration: none;
+    line-height: 2;
+    transition: color 0.3s ease;
+}
+
+.footer-section a:hover {
+    color: #3498db;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li {
+    margin-bottom: 10px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.social-icons a {
+    width: 40px;
+    height: 40px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+
+.social-icons a:hover {
+    background: #3498db;
+    transform: translateY(-3px);
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    color: #bdc3c7;
+}
+</style>
+    <body>
+        <!-- Nav bar start -->
+
+        <nav class="navbar bg-body-tertiary" style="padding: 0; height: 10vh;">
+            <div class="container-fluid" class="nav-bk-color">
+                <a class="navbar-brand" href="#">
+                    <img
+                        src="https://www.shutterstock.com/image-vector/word-portfolio-on-abstract-colorful-260nw-1917315023.jpg"
+                        alt="Logo" width="100" height="24"
+                        class="d-inline-block align-text-top">
+                </a>
+
+                <div class="nav-links">
+                    <ul>
+                        <li><a href="#">home</a></li>
+                        <li><a href="#">about</a></li>
+                        <li><a href="#">contact</a></li>
+                        <li><a href="#">project</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Nav bar Endddddd -->
+
+
+
+        <div class="portfolio-image-content" id="content-image-pic">
+            <div class="image-umer">
+                <img class="rounded-circle" src="./umer.jpeg" width="300px" alt="">
+            </div>
+            <div>
+                 <h2>Hello, It's ME</h2>
+                 <h1>Muhammad Umar</h1>
+                 <h3 style="color: blue;">Fronted-End Developer</h3>
+                 <p>
+                    I'm a passionate front-end developer who <br>
+                    loves building clean,<br>
+                    modern, and responsive websites. My goal <br>
+                    is to turn creative <br>
+                    ideas into interactive digital
+                     experience usiing HTML, CSS, <br>
+                     javascript, and modern frameworks,
+<br><br>
+                </p>
+                <div class="d-flex" id="social-links" >
+                    <a class="fs-1 text-primary" href="https://www.facebook.com"><i class="fa-brands fa-square-facebook"></i></a>
+                   <a class="fs-1" href="https://www.facebook.com"><i class="fa-brands fa-github"></i></a>
+                   <a class="fs-1 text-danger" href="https://www.facebook.com"><i class="fa-brands fa-instagram"></i></a>
+                   <a class="fs-1 text-primary" href="https://www.facebook.com"><i class="fa-brands fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- <h1 style="text-align: center; background: gray;">Our Services</h1> -->
+        <div class="card-top-section">
+            
+            <div class="card-one">
+                 <i style="text-align: center; color: #666666;" id="web-icon" class="fa-solid fa-code"></i>
+                 <h3>Web Devlopment</h3>
+          <p>Creating modern, mobile-friendly <br>
+             websites that look great and work<br>
+             smoothly across all devices..</p>
+            </div>
+       
+
+ <div class="card-one">
+                 <i style="text-align: center;" id="web-icon" class="fa-solid fa-code"></i>
+                 <h3><span style="color: red;">UI</span> <span style="color: black;"> /</span> <span style="color: yellow;">UX</span></h3>
+          <p>Designing clean, user-friendly <br>
+             interfaces that deliver smooth and <br>
+              engaging digital experiences.</p>
+            </div>
+       
+
+
+ <div class="card-one">
+                 <i style="text-align: center;" id="web-icon" class="fa-solid fa-code"></i>
+                 <h3>App Development</h3>
+          <p>Developing user-friendly mobile <br>
+             apps that combine clean design<br>
+             with seamless functionality and performance.</p>
+            </div>
+       
+
+        <div class="card-one">
+              <i style="text-align: center; " id="web-icon" class="fa-solid fa-mobile"></i>
+                 <h3>Tools</h3>
+          <p>Working with industry-standard<br>
+             tools to deliver clean, optimized,<br>
+             reliable, secure, and professional- <br>
+            grade projects.</p>
+            </div>
+            
+ </div>
+ 
+ 
+ 
+  </div>
+  
+   </div>
+
+    <!-- Tools & Frameworks Section -->
+    <div id="tools-containers">
+        <div class="container">
+        <h1 class="section-title">Tools & Frameworks</h1>
+        
+        <div class="row g-4">
+            <!-- HTML Card -->
+            <div class="col-md-6">
+                <div class="card">
+                    <div class="card-body text-center">
+                        <div class="card-logo">
+                            <svg width="80" height="80" viewBox="0 0 512 512">
+                                <path fill="#E44D26" d="M107.6 470.9l-33-370.3h362.8l-33.1 370.2L255.7 512z"/>
+                                <path fill="#F16529" d="M256 480.5l120-33.3 28.3-316.3H256z"/>
+                                <path fill="#EBEBEB" d="M256 268.2h-60.1l-4.1-46.5H256v-45.4H142.1l1.1 12.2 11.2 125.1H256zM256 386.2l-.2.1-50.3-13.6-3.2-36.3h-45.6l6.4 71.3 92.6 25.7.2-.1z"/>
+                                <path fill="#FFF" d="M255.8 268.2v45.4h55.6l-5.2 58.6-50.4 13.6v47.2l92.6-25.7.7-7.6 10.7-119.6 1.1-12.2h-12.2zM255.8 176.3v45.4H365.5l.9-10.2 2.1-23 1.1-12.2z"/>
+                            </svg>
+                        </div>
+                        <h5 class="card-title">HTML</h5>
+                        <p class="card-text">Markup language for creating web pages and applications</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CSS Card -->
+            <div class="col-md-6">
+                <div class="card">
+                    <div class="card-body text-center">
+                        <div class="card-logo">
+                            <svg width="80" height="80" viewBox="0 0 512 512">
+                                <path fill="#264DE4" d="M71.4 460.5l-33-370.3h435.3l-33.1 370.2L255.8 512z"/>
+                                <path fill="#2965F1" d="M256 480.5l175.3-48.6 41.3-462H256z"/>
+                                <path fill="#EBEBEB" d="M256 268.2h-60.1l-4.1-46.5H256v-45.4H142.1l1.1 12.2 11.2 125.1H256zM256 386.2l-.2.1-50.3-13.6-3.2-36.3h-45.6l6.4 71.3 92.6 25.7.2-.1z"/>
+                                <path fill="#FFF" d="M255.8 268.2v45.4h55.6l-5.2 58.6-50.4 13.6v47.2l92.6-25.7.7-7.6 10.7-119.6 1.1-12.2h-12.2zM255.8 176.3v45.4H365.5l.9-10.2 2.1-23 1.1-12.2z"/>
+                            </svg>
+                        </div>
+                        <h5 class="card-title">CSS</h5>
+                        <p class="card-text">Styling language for designing beautiful web interfaces</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- JavaScript Card -->
+            <div class="col-md-6">
+                <div class="card">
+                    <div class="card-body text-center">
+                        <div class="card-logo">
+                            <svg width="80" height="80" viewBox="0 0 512 512">
+                                <rect width="512" height="512" fill="#F7DF1E"/>
+                                <path d="M274.1 366.3c5.2 8.5 12 14.8 24 14.8 10.1 0 16.5-5 16.5-12 0-8.3-6.6-11.3-17.7-16.2l-6.1-2.6c-17.5-7.5-29.2-16.9-29.2-36.8 0-18.3 14-32.3 35.8-32.3 15.5 0 26.7 5.4 34.7 19.5l-19 12.2c-4.2-7.5-8.7-10.4-15.7-10.4-7.2 0-11.7 4.5-11.7 10.4 0 7.3 4.5 10.2 15 14.7l6.1 2.6c20.6 8.8 32.3 17.8 32.3 38 0 21.8-17.1 34.1-40.1 34.1-22.5 0-37-10.7-44.1-24.7l19.9-11.5zM169.4 367.8c3.8 6.7 7.3 12.4 15.6 12.4 8 0 13-3.1 13-15.3v-82.8h24.5v83.2c0 25.2-14.8 36.7-36.3 36.7-19.5 0-30.8-10.1-36.5-22.2l19.7-12z" fill="#000"/>
+                            </svg>
+                        </div>
+                        <h5 class="card-title">JavaScript</h5>
+                        <p class="card-text">Programming language for interactive web functionality</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Git Card -->
+            <div class="col-md-6">
+                <div class="card">
+                    <div class="card-body text-center">
+                        <div class="card-logo">
+                            <svg width="80" height="80" viewBox="0 0 512 512">
+                                <path fill="#F05032" d="M502.3 235.3L276.7 9.7c-13-13-33.8-13-46.8 0l-47 47 59.3 59.3c13.8-4.7 29.7-1.5 40.8 9.6 11.2 11.2 14.4 27.2 9.6 41l57.2 57.2c13.8-4.7 29.8-1.5 41 9.6 15.5 15.5 15.5 40.6 0 56.1-15.5 15.5-40.6 15.5-56.1 0-11.8-11.8-14.7-29-8.9-43.4l-53.3-53.3v140.3c3.8 1.9 7.4 4.4 10.5 7.5 15.5 15.5 15.5 40.6 0 56.1s-40.6 15.5-56.1 0c-15.5-15.5-15.5-40.6 0-56.1 3.8-3.8 8.2-6.8 13-8.9V179.8c-4.8-2.1-9.2-5.1-13-8.9-11.9-11.9-14.8-29.3-8.8-43.8l-58.4-58.4L9.7 229.2c-13 13-13 33.8 0 46.8l225.6 225.6c13 13 33.8 13 46.8 0l224.5-224.5c12.8-13 12.8-33.9-.3-46.8z"/>
+                            </svg>
+                        </div>
+                        <h5 class="card-title">Git</h5>
+                        <p class="card-text">Version control system for tracking code changes</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- GitHub Card -->
+            <div class="col-md-6">
+                <div class="card">
+                    <div class="card-body text-center">
+                        <div class="card-logo">
+                            <svg width="80" height="80" viewBox="0 0 512 512">
+                                <path fill="#181717" d="M256 32C132.3 32 32 134.9 32 261.7c0 101.5 64.2 187.5 153.2 217.9 1.4.3 2.6.4 3.8.4 8.3 0 11.5-6.1 11.5-11.4 0-5.5-.2-19.9-.3-39.1-8.4 1.9-15.9 2.7-22.6 2.7-43.1 0-52.9-33.5-52.9-33.5-10.2-26.5-24.9-33.6-24.9-33.6-19.5-13.7-.1-14.1 1.4-14.1h.1c22.5 2 34.3 23.8 34.3 23.8 11.2 19.6 26.2 25.1 39.6 25.1 10.5 0 20-3.4 25.6-6 2-14.8 7.8-24.9 14.2-30.7-49.7-5.8-102-25.5-102-113.5 0-25.1 8.7-45.6 23-61.6-2.3-5.8-10-29.2 2.2-60.8 0 0 1.6-.5 5-.5 8.1 0 26.4 3.1 56.6 24.1 17.9-5.1 37-7.6 56.1-7.7 19 .1 38.2 2.6 56.1 7.7 30.2-21 48.5-24.1 56.6-24.1 3.4 0 5 .5 5 .5 12.2 31.6 4.5 55 2.2 60.8 14.3 16.1 23 36.6 23 61.6 0 88.2-52.4 107.6-102.3 113.3 8 7.1 15.2 21.1 15.2 42.5 0 30.7-.3 55.5-.3 63 0 5.4 3.1 11.5 11.4 11.5 1.2 0 2.6-.1 4-.4C415.9 449.2 480 363.1 480 261.7 480 134.9 379.7 32 256 32z"/>
+                            </svg>
+                        </div>
+                        <h5 class="card-title">GitHub</h5>
+                        <p class="card-text">Platform for hosting and collaborating on Git repositories</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Netlify Card -->
+            <div class="col-md-6">
+                <div class="card">
+                    <div class="card-body text-center">
+                        <div class="card-logo">
+                            <svg width="80" height="80" viewBox="0 0 512 512">
+                                <defs>
+                                    <radialGradient id="netlify-gradient">
+                                        <stop offset="0%" stop-color="#20C6B7"/>
+                                        <stop offset="100%" stop-color="#4D9ABF"/>
+                                    </radialGradient>
+                                </defs>
+                                <path fill="url(#netlify-gradient)" d="M256 32l192 110.9v221.2L256 475 64 364.1V142.9L256 32zm-32 256h64v64h-64v-64zm0-96h64v64h-64v-64zm-96 0h64v64h-64v-64zm192 0h64v64h-64v-64z"/>
+                            </svg>
+                        </div>
+                        <h5 class="card-title">Netlify</h5>
+                        <p class="card-text">Modern hosting platform for deploying web applications</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Surge.sh Card -->
+            <div class="col-md-6">
+                <div class="card">
+                    <div class="card-body text-center">
+                        <div class="card-logo">
+                            <svg width="80" height="80" viewBox="0 0 512 512">
+                                <circle cx="256" cy="256" r="224" fill="#00D084"/>
+                                <path fill="#FFF" d="M256 128l96 96-96 96-96-96z"/>
+                            </svg>
+                        </div>
+                        <h5 class="card-title">Surge.sh</h5>
+                        <p class="card-text">Simple, single-command web publishing platform</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Firebase Card -->
+            <div class="col-md-6">
+                <div class="card">
+                    <div class="card-body text-center">
+                        <div class="card-logo">
+                            <svg width="80" height="80" viewBox="0 0 512 512">
+                                <path fill="#FFA611" d="M91.9 318.5l42-273.1c1.5-9.8 14.7-12.5 20.5-4.2l60.2 86.4L91.9 318.5z"/>
+                                <path fill="#F57C00" d="M214.6 127.6L91.9 318.5l135.8-82.6-13.1-108.3z"/>
+                                <path fill="#FFCA28" d="M317.3 102.5l-47.8-88.9c-3.3-6.1-12-6.1-15.2 0L214.6 127.6l102.7 190.9 159.5-96.9c9.3-5.7 9.3-19.3 0-25L317.3 102.5z"/>
+                                <path fill="#FFA611" d="M317.3 318.5L227.7 401c-7.2 6.6-18.2 6.6-25.4 0l-110.4-82.5L317.3 318.5z"/>
+                            </svg>
+                        </div>
+                        <h5 class="card-title">Firebase</h5>
+                        <p class="card-text">Backend platform for building and scaling applications</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Database Card -->
+            <div class="col-md-6">
+                <div class="card">
+                    <div class="card-body text-center">
+                        <div class="card-logo">
+                            <svg width="80" height="80" viewBox="0 0 512 512">
+                                <ellipse cx="256" cy="128" rx="192" ry="96" fill="#336791"/>
+                                <path fill="#336791" d="M448 128v64c0 53-86 96-192 96S64 245 64 192v-64"/>
+                                <ellipse cx="256" cy="192" rx="192" ry="96" fill="#5B9BD5"/>
+                                <path fill="#336791" d="M448 192v64c0 53-86 96-192 96S64 309 64 256v-64"/>
+                                <ellipse cx="256" cy="256" rx="192" ry="96" fill="#5B9BD5"/>
+                                <path fill="#336791" d="M448 256v64c0 53-86 96-192 96S64 373 64 320v-64"/>
+                                <ellipse cx="256" cy="320" rx="192" ry="96" fill="#5B9BD5"/>
+                            </svg>
+                        </div>
+                        <h5 class="card-title">Database</h5>
+                        <p class="card-text">Structured storage system for managing application data</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bootstrap Card -->
+            <div class="col-md-6">
+                <div class="card">
+                    <div class="card-body text-center">
+                        <div class="card-logo">
+                            <svg width="80" height="80" viewBox="0 0 512 512">
+                                <rect width="512" height="512" rx="60" fill="#7952B3"/>
+                                <path fill="#FFF" d="M333.5 233.5c10.5-5.5 18.5-13.5 24-23.5 5.5-10.5 8.5-22.5 8.5-36 0-25-8.5-44-25.5-57s-41-19.5-72-19.5H145v304h133.5c32 0 56.5-7.5 73.5-22.5s25.5-36 25.5-63c0-18-4.5-33-13.5-45s-22-20.5-37.5-26.5zM203 147h58c14 0 24.5 3 31.5 9s10.5 15 10.5 27c0 12-3.5 21-10.5 27s-17.5 9-31.5 9h-58v-72zm90 186h-90v-82h90c15 0 26 3.5 33 10.5s10.5 17 10.5 29.5-3.5 22.5-10.5 29.5-18 12.5-33 12.5z"/>
+                            </svg>
+                        </div>
+                        <h5 class="card-title">Bootstrap</h5>
+                        <p class="card-text">Popular CSS framework for responsive web design</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </div>
+
+    <!-- Contact Form Section -->
+    <section class="py-5" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+        <div class="container">
+            <h1 class="section-title text-white mb-5">Contact Me</h1>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="card shadow-lg border-0" style="border-radius: 20px;">
+                        <div class="card-body p-5">
+                            <form id="contactForm">
+                                <div class="row">
+                                    <div class="col-md-6 mb-4">
+                                        <label for="name" class="form-label fw-bold">Full Name</label>
+                                        <input type="text" class="form-control form-control-lg" id="name" 
+                                               placeholder="Enter your name" required 
+                                               style="border-radius: 10px; border: 2px solid #e0e0e0;">
+                                    </div>
+                                    
+                                    <div class="col-md-6 mb-4">
+                                        <label for="email" class="form-label fw-bold">Email Address</label>
+                                        <input type="email" class="form-control form-control-lg" id="email" 
+                                               placeholder="Enter your email" required
+                                               style="border-radius: 10px; border: 2px solid #e0e0e0;">
+                                    </div>
+                                </div>
+                                
+                                <div class="row">
+                                    <div class="col-md-6 mb-4">
+                                        <label for="phone" class="form-label fw-bold">Phone Number</label>
+                                        <input type="tel" class="form-control form-control-lg" id="phone" 
+                                               placeholder="Enter your phone number"
+                                               style="border-radius: 10px; border: 2px solid #e0e0e0;">
+                                    </div>
+                                    
+                                    <div class="col-md-6 mb-4">
+                                        <label for="subject" class="form-label fw-bold">Subject</label>
+                                        <input type="text" class="form-control form-control-lg" id="subject" 
+                                               placeholder="Enter subject" required
+                                               style="border-radius: 10px; border: 2px solid #e0e0e0;">
+                                    </div>
+                                </div>
+                                
+                                <div class="mb-4">
+                                    <label for="message" class="form-label fw-bold">Message</label>
+                                    <textarea class="form-control form-control-lg" id="message" rows="5" 
+                                              placeholder="Write your message here..." required
+                                              style="border-radius: 10px; border: 2px solid #e0e0e0;"></textarea>
+                                </div>
+                                
+                                <div class="d-grid">
+                                    <button type="submit" class="btn btn-lg text-white fw-bold" 
+                                            style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); 
+                                                   border: none; border-radius: 10px; padding: 15px;">
+                                        <i class="fa-solid fa-paper-plane me-2"></i>Send Message
+                                    </button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <!-- About Section -->
+                <div class="footer-section">
+                    <h3>Muhammad Umar</h3>
+                    <p>A passionate front-end developer creating modern, responsive websites and applications.</p>
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://github.com" target="_blank"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://www.instagram.com" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://www.linkedin.com" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#"><i class="fa-solid fa-angle-right"></i> Home</a></li>
+                        <li><a href="#"><i class="fa-solid fa-angle-right"></i> About</a></li>
+                        <li><a href="#"><i class="fa-solid fa-angle-right"></i> Services</a></li>
+                        <li><a href="#"><i class="fa-solid fa-angle-right"></i> Projects</a></li>
+                        <li><a href="#"><i class="fa-solid fa-angle-right"></i> Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div class="footer-section">
+                    <h3>Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="#"><i class="fa-solid fa-angle-right"></i> Web Development</a></li>
+                        <li><a href="#"><i class="fa-solid fa-angle-right"></i> UI/UX Design</a></li>
+                        <li><a href="#"><i class="fa-solid fa-angle-right"></i> App Development</a></li>
+                        <li><a href="#"><i class="fa-solid fa-angle-right"></i> Responsive Design</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p><i class="fa-solid fa-phone"></i> +92 329 2312504</p>
+                    <p><i class="fa-solid fa-envelope"></i> mumar@example.com</p>
+                    <p><i class="fa-solid fa-location-dot"></i> Karachi, Pakistan</p>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <p>&copy; 2024 Muhammad Umar. All Rights Reserved. | Designed with <i class="fa-solid fa-heart" style="color: #e74c3c;"></i> by Muhammad Umar</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form values
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const phone = document.getElementById('phone').value;
+            const subject = document.getElementById('subject').value;
+            const message = document.getElementById('message').value;
+            
+            // Create WhatsApp message
+            const whatsappMessage = `*New Contact Form Message*%0A%0A*Name:* ${name}%0A*Email:* ${email}%0A*Phone:* ${phone}%0A*Subject:* ${subject}%0A*Message:* ${message}`;
+            
+            // Your WhatsApp number (with country code, without + or spaces)
+            const whatsappNumber = '923292312504';
+            
+            // Open WhatsApp with pre-filled message
+            window.open(`https://wa.me/${whatsappNumber}?text=${whatsappMessage}`, '_blank');
+            
+            // Show success message
+            alert('Redirecting to WhatsApp...');
+            
+            // Reset form
+            this.reset();
+        });
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    </body>
+</html>
